@@ -1,0 +1,63 @@
+# --- Python general ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+build/
+dist/
+*.log
+*.pot
+
+# --- Virtual environments ---
+venv/
+env/
+.venv/
+
+# --- Django/Flask/AI specific ---
+db.sqlite3
+*.sqlite3
+*.sqlite
+*.db
+chat_checkpoints.sqlite
+*.pid
+*.json
+
+# --- Environment & credentials ---
+.env
+*.env
+secrets.json
+config.json
+config.yaml
+*.pem
+*.key
+
+# --- Cache & temporary files ---
+.cache/
+tmp/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# --- IDE / OS files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Nginx / deployment ---
+/etc/
+/var/
+/logs/
+/staticfiles/
+/media/
+*.sock
+
+# --- Project specific ---
+static/
+fixtures/
+translator/__pycache__/
+api/__pycache__/
